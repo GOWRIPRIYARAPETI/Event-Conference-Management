@@ -1,0 +1,10 @@
+ID,event_ID,title,speaker,startTime,endTime,roomNo,maxAttendees
+61111111-1111-1111-1111-111111111111,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Introduction to AI,Ramesh Kumar,2026-06-10T09:30:00Z,2026-06-10T10:30:00Z,H101,100
+
+62222222-2222-2222-2222-222222222222,bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,Spring Boot Basics,Suresh Babu,2026-06-15T10:30:00Z,2026-06-15T12:00:00Z,T201,80
+
+63333333-3333-3333-3333-333333333333,cccccccc-cccc-cccc-cccc-cccccccccccc,Cloud Security,Rahul Verma,2026-06-20T10:00:00Z,2026-06-20T11:30:00Z,C301,90
+
+64444444-4444-4444-4444-444444444444,dddddddd-dddd-dddd-dddd-dddddddddddd,React Performance,Keerthi Rao,2026-06-25T11:30:00Z,2026-06-25T12:30:00Z,R101,70
+
+65555555-5555-5555-5555-555555555555,eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,Leadership Skills,Vikram Menon,2026-07-01T10:00:00Z,2026-07-01T11:30:00Z,L100,60

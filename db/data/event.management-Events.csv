@@ -1,0 +1,10 @@
+ID,eventCode,title,description,eventType,startDateTime,endDateTime,venue_ID,maxCapacity,currentRegistrations,status,organizer,capacityCriticality
+aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,EVT1001,AI Summit,"AI conference for employees",Conference,2026-06-10T09:00:00Z,2026-06-10T17:00:00Z,11111111-1111-1111-1111-111111111111,500,200,Published,IT Team,3
+
+bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb,EVT1002,Spring Boot Workshop,"Workshop on Spring Boot basics",Workshop,2026-06-15T10:00:00Z,2026-06-15T16:00:00Z,22222222-2222-2222-2222-222222222222,200,120,Published,Development Team,2
+
+cccccccc-cccc-cccc-cccc-cccccccccccc,EVT1003,Cloud Training,"Cloud security training session",Training,2026-06-20T09:00:00Z,2026-06-20T15:00:00Z,33333333-3333-3333-3333-333333333333,300,150,Draft,Security Team,1
+
+dddddddd-dddd-dddd-dddd-dddddddddddd,EVT1004,React Webinar,"Frontend development webinar",Webinar,2026-06-25T11:00:00Z,2026-06-25T14:00:00Z,44444444-4444-4444-4444-444444444444,250,100,Published,Frontend Team,2
+
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeeee,EVT1005,Leadership Meet,"Annual leadership conference",Conference,2026-07-01T09:00:00Z,2026-07-01T18:00:00Z,55555555-5555-5555-5555-555555555555,150,90,Published,Management Team,3
